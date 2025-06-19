@@ -9,3 +9,6 @@
  
 circuit diagram
 ![image](https://github.com/user-attachments/assets/5dbe1a81-ab41-45b5-bfab-f745a72618e5)
+
+flowchart
+![image](https://github.com/user-attachments/assets/80f99589-61f6-4673-9a2c-cdccc316d12f)
