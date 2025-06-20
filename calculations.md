@@ -3,6 +3,6 @@
 ![Screenshot 2025-06-20 002149](https://github.com/user-attachments/assets/3f213497-6291-42e8-bb0a-ae0d77b265b4)
 
 
-adptor selection
+motor selection
 ![image](https://github.com/user-attachments/assets/4dc7990d-9de6-4893-91b8-4f9d408d6451)
 ![image](https://github.com/user-attachments/assets/51a7704b-05e2-4a74-8a11-18cfa1bddfb4)
