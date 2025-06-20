@@ -12,3 +12,7 @@ circuit diagram
 
 flowchart
 ![image](https://github.com/user-attachments/assets/80f99589-61f6-4673-9a2c-cdccc316d12f)
+
+ bom
+
+![image](https://github.com/user-attachments/assets/1a8d7013-814f-4605-a579-29e8de6aa768)
